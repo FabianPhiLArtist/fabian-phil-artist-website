@@ -40,8 +40,8 @@ const ContactInfo = ({ showTitle = true, className = '' }: ContactInfoProps) => 
         <div className="flex items-start space-x-3">
           <MapPin size={20} className="text-purple-600 mt-1" />
           <div className="text-gray-700">
-            <p>70 Lowaina Street</p>
             <p>Umm Suqeim 1, Dubai, UAE</p>
+            <p>Visits by appointment</p>
           </div>
         </div>
 

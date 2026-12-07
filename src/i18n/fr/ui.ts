@@ -45,6 +45,11 @@ export const frFooterCopy: FooterCopy = {
   tagline: 'Pop art cinétique sur plexiglas superposé.',
   location: 'Dubaï, Émirats arabes unis.',
   navLabel: 'Pied de page',
+  studio: 'Atelier · Umm Suqeim 1, Dubaï',
+  studioNote: 'Sur rendez-vous',
+  whatsapp: 'WhatsApp',
+  gallery: 'Exposé à la Noor Royal Gallery, Jumeirah 2',
+  directions: 'Itinéraire',
 }
 
 export const frImageZoomModalCopy: ImageZoomModalCopy = {
@@ -167,6 +172,10 @@ export const frArtworkDetailCopy: ArtworkDetailCopy = {
   locationStudioDubai: 'Disponible à l’atelier de l’artiste, Dubaï',
   locationStudioMegeve: 'Disponible à l’atelier de l’artiste, Megève',
   locationNoor: 'Présentée à la Noor Royal Gallery, Dubaï',
+  seeAtNoor: 'À voir à la Noor Royal Gallery, Jumeirah 2',
+  seeAtStudio: 'À voir à l’atelier, Umm Suqeim 1 · sur rendez-vous',
+  directions: 'Itinéraire',
+  whatsapp: 'WhatsApp',
   soldPrice: 'VENDU',
   available: 'Disponible',
   sold: 'VENDU',

@@ -5,7 +5,8 @@ import { useParams } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import { ArrowLeft, X } from 'lucide-react'
+import { ArrowLeft, MapPin, X } from 'lucide-react'
+import { NOOR_MAPS_URL, STUDIO_AREA_MAPS_URL, STUDIO_VISIT_WHATSAPP } from '@/lib/locations'
 import { artworks } from '@/data/artworks'
 import { artworkSlugs } from '@/data/artworkSlugs'
 import { collectionsForArtwork, type CollectionSlug } from '@/data/collections'
@@ -57,6 +58,10 @@ export type ArtworkDetailCopy = {
   locationStudioDubai: string
   locationStudioMegeve: string
   locationNoor: string
+  seeAtNoor: string
+  seeAtStudio: string
+  directions: string
+  whatsapp: string
   soldPrice: string
   available: string
   sold: string
@@ -122,6 +127,10 @@ const englishCopy: ArtworkDetailCopy = {
   locationStudioDubai: 'Available from the Artist’s Studio, Dubai',
   locationStudioMegeve: 'Available from the Artist’s Studio, Megève',
   locationNoor: 'Presented at Noor Royal Gallery, Dubai',
+  seeAtNoor: 'See it at Noor Royal Gallery, Jumeirah 2',
+  seeAtStudio: 'See it at the studio, Umm Suqeim 1 · by appointment',
+  directions: 'Directions',
+  whatsapp: 'WhatsApp',
   soldPrice: 'SOLD',
   available: 'Available',
   sold: 'SOLD',
@@ -413,6 +422,30 @@ export default function ArtworkDetail({ copy = englishCopy, text }: { copy?: Art
                   </dd>
                 </div>
               </dl>
+              {artwork.available && (artwork.location === 'noor-royal' || artwork.location === 'studio-dubai') && (
+                <p className="-mt-6 mb-10 flex items-start gap-2 text-sm text-gray-900 font-light">
+                  <a
+                    href={artwork.location === 'noor-royal' ? NOOR_MAPS_URL : STUDIO_AREA_MAPS_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={artwork.location === 'noor-royal' ? copy.seeAtNoor : copy.seeAtStudio}
+                    className="mt-0.5 hover:text-gray-500 transition-colors"
+                  >
+                    <MapPin size={16} strokeWidth={1.5} aria-hidden="true" />
+                  </a>
+                  <span>
+                    {artwork.location === 'noor-royal' ? copy.seeAtNoor : copy.seeAtStudio} ·{' '}
+                    <a
+                      href={artwork.location === 'noor-royal' ? NOOR_MAPS_URL : STUDIO_VISIT_WHATSAPP[locale === 'fr' ? 'fr' : 'en']}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 hover:text-gray-500"
+                    >
+                      {artwork.location === 'noor-royal' ? copy.directions : copy.whatsapp}
+                    </a>
+                  </span>
+                </p>
+              )}
               {artwork.available && (
                 <div className="-mt-6 mb-10 space-y-1.5 text-xs text-gray-500 font-light leading-relaxed">
                   <p>{copy.includedNote}</p>
