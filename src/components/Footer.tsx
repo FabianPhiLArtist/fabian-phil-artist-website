@@ -2,12 +2,19 @@ import React from 'react'
 import type { Locale } from '@/i18n/locales'
 import { englishNavLabels, type NavKey } from '@/i18n/navigation'
 import LocaleLink from '@/components/LocaleLink'
+import { MapPin } from 'lucide-react'
+import { NOOR_MAPS_URL, STUDIO_AREA_MAPS_URL, STUDIO_VISIT_WHATSAPP } from '@/lib/locations'
 
 export type FooterCopy = {
   labels: Record<NavKey, string>
   tagline: string
   location: string
   navLabel: string
+  studio: string
+  studioNote: string
+  whatsapp: string
+  gallery: string
+  directions: string
 }
 
 const englishCopy: FooterCopy = {
@@ -15,6 +22,11 @@ const englishCopy: FooterCopy = {
   tagline: 'Kinetic pop art on layered plexiglass.',
   location: 'Dubai, UAE.',
   navLabel: 'Footer',
+  studio: 'Studio · Umm Suqeim 1, Dubai',
+  studioNote: 'By appointment',
+  whatsapp: 'WhatsApp',
+  gallery: 'On show at Noor Royal Gallery, Jumeirah 2',
+  directions: 'Directions',
 }
 
 const footerKeys: NavKey[] = ['gallery', 'about', 'exhibitions', 'collaborations', 'price-inquiry', 'contact', 'faq']
@@ -33,6 +45,30 @@ const Footer = ({ locale, copy = englishCopy }: { locale: Locale; copy?: FooterC
               <br />
               {copy.location}
             </p>
+            <ul className="mt-5 space-y-2 text-sm font-light text-gray-600">
+              <li className="flex items-start gap-2">
+                <a href={STUDIO_AREA_MAPS_URL} target="_blank" rel="noopener noreferrer" aria-label={copy.studio} className="mt-0.5 text-gray-900 hover:text-gray-500 transition-colors">
+                  <MapPin size={16} strokeWidth={1.5} aria-hidden="true" />
+                </a>
+                <span>
+                  {copy.studio} · {copy.studioNote} ·{' '}
+                  <a href={STUDIO_VISIT_WHATSAPP[locale === 'fr' ? 'fr' : 'en']} target="_blank" rel="noopener noreferrer" className="text-gray-900 underline underline-offset-2 hover:text-gray-500">
+                    {copy.whatsapp}
+                  </a>
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <a href={NOOR_MAPS_URL} target="_blank" rel="noopener noreferrer" aria-label={copy.gallery} className="mt-0.5 text-gray-900 hover:text-gray-500 transition-colors">
+                  <MapPin size={16} strokeWidth={1.5} aria-hidden="true" />
+                </a>
+                <span>
+                  {copy.gallery} ·{' '}
+                  <a href={NOOR_MAPS_URL} target="_blank" rel="noopener noreferrer" className="text-gray-900 underline underline-offset-2 hover:text-gray-500">
+                    {copy.directions}
+                  </a>
+                </span>
+              </li>
+            </ul>
             <div className="mt-5 space-y-2">
               <a
                 href="https://instagram.com/fabianphilartist"

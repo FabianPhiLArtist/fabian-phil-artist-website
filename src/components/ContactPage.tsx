@@ -5,6 +5,8 @@ import { useLocale } from '@/i18n/useLocale'
 import { collectorLocationLabel, collectorLocationOptions } from '@/lib/collectorLocations'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { WHATSAPP_URL } from '@/lib/whatsapp'
+import { MapPin } from 'lucide-react'
+import { NOOR_MAPS_URL, STUDIO_AREA_MAPS_URL, STUDIO_VISIT_WHATSAPP } from '@/lib/locations'
 import { errorBoxClass, fieldClass, labelClass, primaryButtonClass, textLinkClass } from '@/lib/formStyles'
 
 export type ContactPageCopy = {
@@ -18,6 +20,12 @@ export type ContactPageCopy = {
   studioAddress: string
   addressLines: [string, string]
   studioNote: string
+  studioWhatsapp: string
+  galleryLabel: string
+  galleryName: string
+  galleryArea: string
+  galleryNote: string
+  directions: string
   socialMedia: string
   socialNote: string
   sendMessage: string
@@ -62,9 +70,15 @@ const englishCopy: ContactPageCopy = {
   emailNote: 'For inquiries and commissions',
   whatsapp: 'WhatsApp',
   whatsappNote: 'Quick messages and calls',
-  studioAddress: 'Studio Address',
-  addressLines: ['70 Lowaina Street', 'Umm Suqeim 1, Dubai, UAE'],
-  studioNote: 'Visit by appointment',
+  studioAddress: 'Studio',
+  addressLines: ['Umm Suqeim 1, near Al Manara Road', 'Dubai, UAE'],
+  studioNote: 'Visits by appointment',
+  studioWhatsapp: 'WhatsApp to arrange a visit →',
+  galleryLabel: 'See the work in person',
+  galleryName: 'Noor Royal Gallery',
+  galleryArea: 'Jumeirah 2, Dubai',
+  galleryNote: 'Selected works on show',
+  directions: 'Get directions →',
   socialMedia: 'Social Media',
   socialNote: 'Follow for latest updates',
   sendMessage: 'Send a Message',
@@ -193,11 +207,36 @@ const ContactPage = ({ copy = englishCopy }: { copy?: ContactPageCopy }) => {
 
               <div>
                 <h3 className={infoLabelClass}>{copy.studioAddress}</h3>
-                <div className="text-base text-gray-900 font-light leading-relaxed">
-                  <p>{copy.addressLines[0]}</p>
-                  <p>{copy.addressLines[1]}</p>
+                <div className="flex items-start gap-2 text-base text-gray-900 font-light leading-relaxed">
+                  <a href={STUDIO_AREA_MAPS_URL} target="_blank" rel="noopener noreferrer" aria-label={`${copy.studioAddress}: ${copy.addressLines[0]}`} className="mt-1 hover:text-gray-500 transition-colors">
+                    <MapPin size={18} strokeWidth={1.5} aria-hidden="true" />
+                  </a>
+                  <div>
+                    <p>{copy.addressLines[0]}</p>
+                    <p>{copy.addressLines[1]}</p>
+                  </div>
                 </div>
                 <p className="text-sm text-gray-500 font-light mt-1">{copy.studioNote}</p>
+                <a href={STUDIO_VISIT_WHATSAPP[locale === 'fr' ? 'fr' : 'en']} target="_blank" rel="noopener noreferrer" className={`inline-block mt-2 ${textLinkClass}`}>
+                  {copy.studioWhatsapp}
+                </a>
+              </div>
+
+              <div>
+                <h3 className={infoLabelClass}>{copy.galleryLabel}</h3>
+                <div className="flex items-start gap-2 text-base text-gray-900 font-light leading-relaxed">
+                  <a href={NOOR_MAPS_URL} target="_blank" rel="noopener noreferrer" aria-label={`${copy.galleryName}, ${copy.galleryArea}`} className="mt-1 hover:text-gray-500 transition-colors">
+                    <MapPin size={18} strokeWidth={1.5} aria-hidden="true" />
+                  </a>
+                  <div>
+                    <p>{copy.galleryName}</p>
+                    <p>{copy.galleryArea}</p>
+                  </div>
+                </div>
+                <p className="text-sm text-gray-500 font-light mt-1">{copy.galleryNote}</p>
+                <a href={NOOR_MAPS_URL} target="_blank" rel="noopener noreferrer" className={`inline-block mt-2 ${textLinkClass}`}>
+                  {copy.directions}
+                </a>
               </div>
 
               <div>
