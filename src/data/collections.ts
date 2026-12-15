@@ -32,9 +32,9 @@ export const collections: Collection[] = [
   {
     slug: 'pop-glasses',
     name: 'Pop Glasses',
-    seoTitle: "Pop Glasses | Contemporary Portrait Pop Art by Fabian PhiL",
+    seoTitle: "Pop Art Glasses Portraits | Original Kinetic Art, Dubai",
     description:
-      'Pop Glasses by Fabian PhiL: black-and-white kinetic portraits with fluorescent glasses, painted across layered plexiglass that changes with perspective.',
+      'Pop art portraits with fluorescent glasses: Angelina Jolie, Emma Stone, Gigi Hadid, Beyoncé and more, on layered plexiglass that shifts as you move. Original 1/1 works by Fabian PhiL, Dubai.',
     intro:
       "Pop Glasses is one of Fabian PhiL’s most recognisable visual languages, combining expressive portraiture, fluorescent colour and layered movement that changes with the viewer. The series includes Hollywood actresses Angelina Jolie, Emma Stone and Lucy Liu, alongside models Gigi Hadid and Kate Upton.",
     includes: (artwork) => isInSeries(artwork, 'Pop glasses Collection'),
@@ -42,9 +42,9 @@ export const collections: Collection[] = [
   {
     slug: 'wanted',
     name: 'Wanted',
-    seoTitle: "Wanted | Mugshot Pop Art by Fabian PhiL",
+    seoTitle: "Mugshot Pop Art | Wanted Celebrity Portraits by Fabian PhiL",
     description:
-      'Wanted and mugshot portraits by Fabian PhiL: layered plexiglass artworks combining expressive faces, text and humorous or provocative titles.',
+      'Celebrity mugshot pop art: Brad Pitt, Woody Allen, Steve McQueen, Hrithik Roshan and more, as Wanted portraits on layered plexiglass that change as you move. Original 1/1 works, Dubai.',
     intro:
       "Wanted brings together Fabian PhiL’s portrait and mugshot language, combining expressive faces, text and humorous or provocative titles that turn each subject into a character.",
     includes: (artwork) =>
@@ -55,9 +55,9 @@ export const collections: Collection[] = [
   {
     slug: 'f1-motorsport',
     name: 'F1 / Motorsport',
-    seoTitle: "F1 Pop Art & Motorsport Art | Fabian PhiL",
+    seoTitle: "F1 Pop Art | Original Leclerc & Senna Paintings | Fabian PhiL",
     description:
-      'Explore original Formula 1 and motorsport art by Fabian PhiL, including kinetic portraits and layered plexiglass works inspired by racing, drivers and iconic circuits.',
+      'Original F1 pop art by Dubai-based artist Fabian PhiL: Charles Leclerc in Monaco and Monza, Ayrton Senna, hand-painted on layered plexiglass that moves as you walk past. Unique 1/1 works.',
     intro:
       "Fabian PhiL’s Formula 1 (F1) and motorsport works translate racing personalities and visual culture into layered pop compositions that shift with the viewer.",
     includes: (artwork) => isInSeries(artwork, 'F1 Collection'),
@@ -66,7 +66,7 @@ export const collections: Collection[] = [
   {
     slug: 'panda-zen',
     name: 'Panda / Zen',
-    seoTitle: "Panda Pop Art & Zen Works | Fabian PhiL",
+    seoTitle: "Panda Pop Art | Original Zen Panda Paintings | Fabian PhiL",
     description:
       'Panda artworks by Fabian PhiL: playful panda imagery and zen landscapes on layered plexiglass, a quieter counterpoint to his portrait practice.',
     intro:
