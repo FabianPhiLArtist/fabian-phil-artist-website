@@ -50,6 +50,7 @@ export const frFooterCopy: FooterCopy = {
   whatsapp: 'WhatsApp',
   gallery: 'Exposé à la Noor Royal Gallery, Jumeirah 2',
   directions: 'Itinéraire',
+  dubaiPage: 'Art contemporain à Dubaï',
 }
 
 export const frImageZoomModalCopy: ImageZoomModalCopy = {

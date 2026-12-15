@@ -30,6 +30,7 @@ const englishStaticRoutes: AppRoute[] = [
   'contact',
   'price-inquiry',
   'faq',
+  'dubai',
 ]
 
 function sitemapEntry(locale: Locale, route: AppRoute, id?: string | number): SitemapEntry {
