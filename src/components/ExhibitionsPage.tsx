@@ -23,6 +23,7 @@ export type ExhibitionsCopy = {
   websiteLabel: string
   watchVideo: string
   viewArtworks: string
+  dubaiPage: string
 }
 
 const englishCopy: ExhibitionsCopy = {
@@ -34,6 +35,7 @@ const englishCopy: ExhibitionsCopy = {
   websiteLabel: 'Website',
   watchVideo: 'Watch with sound and controls',
   viewArtworks: 'View the artworks →',
+  dubaiPage: 'Contemporary art in Dubai: where to see and collect the work →',
 }
 
 const imageGridClass = (count: number) => {
@@ -229,6 +231,9 @@ const ExhibitionsPage = ({ exhibitions = englishExhibitions, copy = englishCopy,
         <div className="mt-20 md:mt-28 border-t border-gray-200 pt-8">
           <Link href={localizedHref(locale, 'gallery')} className={textLinkClass}>
             {copy.viewArtworks}
+          </Link>
+          <Link href={localizedHref(locale, 'dubai')} className={`${textLinkClass} block mt-5`}>
+            {copy.dubaiPage}
           </Link>
         </div>
       </div>

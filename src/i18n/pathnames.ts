@@ -12,6 +12,7 @@ export type AppRoute =
   | 'faq'
   | 'price-inquiry'
   | 'contact'
+  | 'dubai'
   | 'artwork'
   | 'collection'
   | 'motion'
@@ -30,6 +31,7 @@ const publicSegments: Record<Locale, Record<Exclude<AppRoute, 'home'>, string>> 
     faq: 'faq',
     'price-inquiry': 'price-inquiry',
     contact: 'contact',
+    dubai: 'contemporary-art-dubai',
     artwork: 'artwork',
     collection: 'collections',
     motion: 'motion',
@@ -45,6 +47,7 @@ const publicSegments: Record<Locale, Record<Exclude<AppRoute, 'home'>, string>> 
     faq: 'faq',
     'price-inquiry': 'demande-de-prix',
     contact: 'contact',
+    dubai: 'art-contemporain-dubai',
     artwork: 'oeuvre',
     collection: 'collections',
     motion: 'motion',

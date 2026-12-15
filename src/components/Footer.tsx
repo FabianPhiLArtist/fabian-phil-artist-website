@@ -15,6 +15,7 @@ export type FooterCopy = {
   whatsapp: string
   gallery: string
   directions: string
+  dubaiPage: string
 }
 
 const englishCopy: FooterCopy = {
@@ -27,6 +28,7 @@ const englishCopy: FooterCopy = {
   whatsapp: 'WhatsApp',
   gallery: 'On show at Noor Royal Gallery, Jumeirah 2',
   directions: 'Directions',
+  dubaiPage: 'Contemporary art in Dubai',
 }
 
 const footerKeys: NavKey[] = ['gallery', 'about', 'exhibitions', 'collaborations', 'price-inquiry', 'contact', 'faq']
@@ -84,6 +86,13 @@ const Footer = ({ locale, copy = englishCopy }: { locale: Locale; copy?: FooterC
                 className="block text-xs tracking-[0.16em] uppercase text-gray-900 hover:text-gray-500 transition-colors"
               >
                 {copy.labels.contact}
+              </LocaleLink>
+              <LocaleLink
+                locale={locale}
+                route="dubai"
+                className="block text-xs tracking-[0.16em] uppercase text-gray-900 hover:text-gray-500 transition-colors"
+              >
+                {copy.dubaiPage}
               </LocaleLink>
             </div>
           </div>
