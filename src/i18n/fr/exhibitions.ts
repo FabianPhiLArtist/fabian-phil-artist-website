@@ -11,6 +11,7 @@ export const frExhibitionsCopy: ExhibitionsCopy = {
   websiteLabel: 'Site web',
   watchVideo: 'Regarder avec le son et les commandes',
   viewArtworks: 'Voir les œuvres →',
+  dubaiPage: 'Art contemporain à Dubaï : où voir et acquérir les œuvres →',
 }
 
 // French text only: titles (official names), links, images, videos and event dates come from the

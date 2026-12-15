@@ -19,6 +19,7 @@ export const frContactCopy: ContactPageCopy = {
   galleryArea: 'Jumeirah 2, Dubaï',
   galleryNote: 'Une sélection d’œuvres exposées',
   directions: 'Itinéraire →',
+  dubaiPage: 'Découvrir l’art contemporain à Dubaï →',
   socialMedia: 'Réseaux sociaux',
   socialNote: 'Pour suivre les dernières actualités',
   sendMessage: 'Envoyer un message',
