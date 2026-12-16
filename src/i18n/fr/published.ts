@@ -16,6 +16,7 @@ export const publishedFrenchPages: readonly StaticRoute[] = [
   'collaborations',
   'professionals',
   'price-inquiry',
+  'dubai',
 ]
 
 export const publishedFrenchCollections: readonly CollectionSlug[] = [

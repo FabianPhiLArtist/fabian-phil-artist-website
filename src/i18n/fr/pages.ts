@@ -5,6 +5,7 @@ import { frCollaborationsSeo } from './collaborations'
 import { frFaqItems } from './faq'
 import { frPriceInquirySeo } from './priceInquiry'
 import { frProfessionalsSeo } from './professionals'
+import { frDubaiSeo } from './dubai'
 
 export type FrStaticPages = {
   [R in StaticRoute]?: R extends 'faq' ? FrFaqPageContent : FrStaticPageContent
@@ -64,4 +65,5 @@ export const frStaticPages: FrStaticPages = {
   collaborations: { seo: frCollaborationsSeo },
   professionals: { seo: frProfessionalsSeo },
   'price-inquiry': { seo: frPriceInquirySeo },
+  dubai: { seo: frDubaiSeo },
 }
