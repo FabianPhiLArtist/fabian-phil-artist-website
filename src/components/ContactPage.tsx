@@ -8,6 +8,7 @@ import { WHATSAPP_URL } from '@/lib/whatsapp'
 import { MapPin } from 'lucide-react'
 import LocaleLink from '@/components/LocaleLink'
 import { NOOR_MAPS_URL, STUDIO_AREA_MAPS_URL, STUDIO_VISIT_WHATSAPP } from '@/lib/locations'
+import { PRESS_KIT_PDF, PORTFOLIO_PDF } from '@/lib/downloads'
 import { errorBoxClass, fieldClass, labelClass, primaryButtonClass, textLinkClass } from '@/lib/formStyles'
 
 export type ContactPageCopy = {
@@ -28,6 +29,10 @@ export type ContactPageCopy = {
   galleryNote: string
   directions: string
   dubaiPage: string
+  pressLabel: string
+  pressNote: string
+  pressKit: string
+  portfolio: string
   socialMedia: string
   socialNote: string
   sendMessage: string
@@ -82,6 +87,10 @@ const englishCopy: ContactPageCopy = {
   galleryNote: 'Selected works on show',
   directions: 'Get directions →',
   dubaiPage: 'Discover contemporary art in Dubai →',
+  pressLabel: 'Press & galleries',
+  pressNote: 'Price list on request.',
+  pressKit: 'Download the press & gallery kit (PDF) →',
+  portfolio: 'Download the portfolio (PDF) →',
   socialMedia: 'Social Media',
   socialNote: 'Follow for latest updates',
   sendMessage: 'Send a Message',
@@ -243,6 +252,17 @@ const ContactPage = ({ copy = englishCopy }: { copy?: ContactPageCopy }) => {
                 <LocaleLink locale={locale} route="dubai" className={`block mt-3 ${textLinkClass}`}>
                   {copy.dubaiPage}
                 </LocaleLink>
+              </div>
+
+              <div>
+                <h3 className={infoLabelClass}>{copy.pressLabel}</h3>
+                <a href={PRESS_KIT_PDF} target="_blank" rel="noopener" className={`block ${textLinkClass}`}>
+                  {copy.pressKit}
+                </a>
+                <a href={PORTFOLIO_PDF} target="_blank" rel="noopener" className={`block mt-2 ${textLinkClass}`}>
+                  {copy.portfolio}
+                </a>
+                <p className="text-sm text-gray-500 font-light mt-2">{copy.pressNote}</p>
               </div>
 
               <div>

@@ -51,6 +51,8 @@ export const frFooterCopy: FooterCopy = {
   gallery: 'Exposé à la Noor Royal Gallery, Jumeirah 2',
   directions: 'Itinéraire',
   dubaiPage: 'Art contemporain à Dubaï',
+  pressKit: 'Dossier de presse et galeries (PDF)',
+  portfolio: 'Portfolio (PDF)',
 }
 
 export const frImageZoomModalCopy: ImageZoomModalCopy = {

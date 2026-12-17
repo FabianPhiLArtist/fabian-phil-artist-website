@@ -2,6 +2,7 @@ import React from 'react'
 import type { Locale } from '@/i18n/locales'
 import { englishNavLabels, type NavKey } from '@/i18n/navigation'
 import LocaleLink from '@/components/LocaleLink'
+import { PRESS_KIT_PDF, PORTFOLIO_PDF } from '@/lib/downloads'
 import { MapPin } from 'lucide-react'
 import { NOOR_MAPS_URL, STUDIO_AREA_MAPS_URL, STUDIO_VISIT_WHATSAPP } from '@/lib/locations'
 
@@ -16,6 +17,8 @@ export type FooterCopy = {
   gallery: string
   directions: string
   dubaiPage: string
+  pressKit: string
+  portfolio: string
 }
 
 const englishCopy: FooterCopy = {
@@ -29,6 +32,8 @@ const englishCopy: FooterCopy = {
   gallery: 'On show at Noor Royal Gallery, Jumeirah 2',
   directions: 'Directions',
   dubaiPage: 'Contemporary art in Dubai',
+  pressKit: 'Press & gallery kit (PDF)',
+  portfolio: 'Portfolio (PDF)',
 }
 
 const footerKeys: NavKey[] = ['gallery', 'about', 'exhibitions', 'collaborations', 'price-inquiry', 'contact', 'faq']
@@ -94,6 +99,22 @@ const Footer = ({ locale, copy = englishCopy }: { locale: Locale; copy?: FooterC
               >
                 {copy.dubaiPage}
               </LocaleLink>
+              <a
+                href={PRESS_KIT_PDF}
+                target="_blank"
+                rel="noopener"
+                className="block text-xs tracking-[0.16em] uppercase text-gray-900 hover:text-gray-500 transition-colors"
+              >
+                {copy.pressKit}
+              </a>
+              <a
+                href={PORTFOLIO_PDF}
+                target="_blank"
+                rel="noopener"
+                className="block text-xs tracking-[0.16em] uppercase text-gray-900 hover:text-gray-500 transition-colors"
+              >
+                {copy.portfolio}
+              </a>
             </div>
           </div>
 
