@@ -5,7 +5,7 @@ import { frWhatsapp } from './ui'
 export const frDubaiSeo = {
   title: 'Art contemporain à Dubaï | Fabian PhiL, artiste pop à Dubaï',
   description:
-    'Pop art qui bouge par Fabian PhiL, artiste français installé à Dubaï : portraits peints à la main sur plexiglas superposé. À voir à la Noor Royal Gallery, Jumeirah 2, ou à l’atelier d’Umm Suqeim.',
+    'Pop art qui bouge par Fabian PhiL, artiste français installé à Dubaï : portraits sur plexiglas superposé. À voir à la Noor Royal Gallery, Jumeirah 2, ou à l’atelier d’Umm Suqeim.',
   ogImageAlt: frArtistEntity.portraitCaption,
 }
 
@@ -13,7 +13,7 @@ export const frDubaiCopy: DubaiCopy = {
   heading: 'Art contemporain à Dubaï',
   lead: 'Le pop art qui bouge, peint à Dubaï par l’artiste français Fabian PhiL.',
   intro:
-    'Chaque œuvre est peinte à la main sur deux plaques de plexiglas superposées. Quand on passe devant, le portrait se décale et son expression change : aucune photo ne peut tout montrer. C’est pourquoi le mieux est de découvrir les œuvres en vrai, à Dubaï.',
+    'Chaque œuvre est construite sur deux plaques de plexiglas superposées, la plaque avant peinte. Quand on passe devant, le portrait se décale et son expression change : aucune photo ne peut tout montrer. C’est pourquoi le mieux est de découvrir les œuvres en vrai, à Dubaï.',
   seeHeading: 'Où voir les œuvres à Dubaï',
   onShow: 'Exposé',
   galleryArea: 'Jumeirah 2, Dubaï',

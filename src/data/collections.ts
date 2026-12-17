@@ -57,7 +57,7 @@ export const collections: Collection[] = [
     name: 'F1 / Motorsport',
     seoTitle: "F1 Pop Art | Original Leclerc & Senna Paintings | Fabian PhiL",
     description:
-      'Original F1 pop art by Dubai-based artist Fabian PhiL: Charles Leclerc in Monaco and Monza, Ayrton Senna, hand-painted on layered plexiglass that moves as you walk past. Unique 1/1 works.',
+      'Original F1 pop art by Dubai-based artist Fabian PhiL: Charles Leclerc in Monaco and Monza, Ayrton Senna, on layered plexiglass that moves as you walk past. Unique 1/1 works.',
     intro:
       "Fabian PhiL’s Formula 1 (F1) and motorsport works translate racing personalities and visual culture into layered pop compositions that shift with the viewer.",
     includes: (artwork) => isInSeries(artwork, 'F1 Collection'),

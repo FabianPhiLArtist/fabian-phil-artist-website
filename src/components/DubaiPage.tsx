@@ -46,7 +46,7 @@ export const englishDubaiCopy: DubaiCopy = {
   heading: 'Contemporary art in Dubai',
   lead: 'Pop art that moves, painted in Dubai by French artist Fabian PhiL.',
   intro:
-    'Each work is hand-painted on two layers of plexiglass. As you walk past, the portrait shifts and its expression changes, so no photograph can fully show it. That is why the best way to discover the work is in person, in Dubai.',
+    'Each work is built from two layers of plexiglass, the front layer painted. As you walk past, the portrait shifts and its expression changes, so no photograph can fully show it. That is why the best way to discover the work is in person, in Dubai.',
   seeHeading: 'Where to see the work in Dubai',
   onShow: 'On show',
   galleryArea: 'Jumeirah 2, Dubai',
