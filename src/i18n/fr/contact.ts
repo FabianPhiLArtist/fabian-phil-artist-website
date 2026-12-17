@@ -1,5 +1,6 @@
 import type { ContactPageCopy } from '@/components/ContactPage'
 import { frCollectorInquiryCopy, frWhatsapp } from './ui'
+import { PRESS_KIT_PDF_FR } from '@/lib/downloads'
 
 export const frContactCopy: ContactPageCopy = {
   heading: 'Contact',
@@ -22,8 +23,9 @@ export const frContactCopy: ContactPageCopy = {
   dubaiPage: 'Découvrir l’art contemporain à Dubaï →',
   pressLabel: 'Presse et galeries',
   pressNote: 'Liste de prix sur demande.',
+  pressKitHref: PRESS_KIT_PDF_FR,
   pressKit: 'Télécharger le dossier de presse et galeries (PDF) →',
-  portfolio: 'Télécharger le portfolio (PDF) →',
+  portfolio: 'Télécharger le portfolio, en anglais (PDF) →',
   socialMedia: 'Réseaux sociaux',
   socialNote: 'Pour suivre les dernières actualités',
   sendMessage: 'Envoyer un message',

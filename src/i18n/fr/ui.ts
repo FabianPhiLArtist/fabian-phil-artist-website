@@ -52,7 +52,7 @@ export const frFooterCopy: FooterCopy = {
   directions: 'Itinéraire',
   dubaiPage: 'Art contemporain à Dubaï',
   pressKit: 'Dossier de presse et galeries (PDF)',
-  portfolio: 'Portfolio (PDF)',
+  portfolio: 'Portfolio, en anglais (PDF)',
 }
 
 export const frImageZoomModalCopy: ImageZoomModalCopy = {

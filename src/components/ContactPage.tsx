@@ -32,6 +32,7 @@ export type ContactPageCopy = {
   pressLabel: string
   pressNote: string
   pressKit: string
+  pressKitHref?: string
   portfolio: string
   socialMedia: string
   socialNote: string
@@ -256,7 +257,7 @@ const ContactPage = ({ copy = englishCopy }: { copy?: ContactPageCopy }) => {
 
               <div>
                 <h3 className={infoLabelClass}>{copy.pressLabel}</h3>
-                <a href={PRESS_KIT_PDF} target="_blank" rel="noopener" className={`block ${textLinkClass}`}>
+                <a href={copy.pressKitHref ?? PRESS_KIT_PDF} target="_blank" rel="noopener" className={`block ${textLinkClass}`}>
                   {copy.pressKit}
                 </a>
                 <a href={PORTFOLIO_PDF} target="_blank" rel="noopener" className={`block mt-2 ${textLinkClass}`}>
