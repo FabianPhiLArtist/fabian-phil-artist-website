@@ -18,7 +18,7 @@ export type HeroCopy = {
 }
 
 const englishCopy: HeroCopy = {
-  title: 'Pop art that moves.',
+  title: 'Pop Art That Moves.',
   intro:
     'French pop artist based in Dubai. Original kinetic portraits on layered plexiglass: move, and the image changes.',
   primaryCta: 'View available art →',
